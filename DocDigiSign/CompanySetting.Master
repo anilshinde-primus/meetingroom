@@ -1,0 +1,73 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="CompanySetting.master.cs" Inherits="DocDigiSign.CompanySetting" %>
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head runat="server">
+    <title> My ASP.NET Application</title>
+
+    <asp:PlaceHolder runat="server">
+
+    </asp:PlaceHolder>
+    <link href="Bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="AppCss/StyleSheetSetting.css" rel="stylesheet" />
+    <link href="AppCss/StyleSheet.css" rel="stylesheet" />
+  
+  
+   
+    <script src="../JQuery/jquery-3.5.1.min.js"></script>
+    <script src="../Bootstrap/js/bootstrap.bundle.min.js"></script>
+    
+ 
+     
+</head>
+<body>
+    <form runat="server">
+
+        <div class="d-flex" id="wrapper">
+            <div class="bg-light border-light" id="sidebar-wrapper">
+                <div ID="LoginPerson" class="sidebar-heading" runat="server">
+                    <asp:Label ID="lblLoginPerson" runat="server"></asp:Label>
+                </div>
+                <div class="list-group list-group-flush">
+                    <a ID="anchorRegComany" href="#" runat="server" class="list-group-item list-group-item-action bg-light">Register Company</a>
+                    <a ID="anchorEditComany" href="#" runat="server" class="list-group-item list-group-item-action bg-light">Edit Company</a>
+                    <a ID="anchorConfigMail" href="#" runat="server"  class="list-group-item list-group-item-action bg-light">Config Mail Server</a>
+                    <a ID="anchorManageUser" href="#" runat="server"  class="list-group-item list-group-item-action bg-light">Manage Admin</a>
+                    <a ID="anchorMyInfo" href="#" runat="server"  class="list-group-item list-group-item-action bg-light">My Info</a>
+                    <asp:LinkButton ID="LinkButtonLogout" class="list-group-item list-group-item-action bg-light" runat="server"  OnClick="LinkButtonLogout_Click" CausesValidation="False" >Log out</asp:LinkButton>
+                </div>
+                
+
+            </div>
+
+            <div id="page-content-wrapper">
+                <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+                    <button type="button" id="menu-toggle" class="btn btn-primary">
+                        <i class="fa fa-bars"></i>
+                        <span class="sr-only">Toggle Menu</span>
+                    </button>
+                </nav>
+                <div class="m-1 body-content">
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+                    <hr />
+                    <footer>
+                        <p>&copy; Primus Techsystems Pvt. Ltd. <%: DateTime.Now.Year %>- </p>
+                    </footer>
+                </div>
+            </div>
+
+        </div>
+       
+    </form>
+</body>
+    <script>
+            
+        $("#menu-toggle").click(function (e) {
+                e.preventDefault();
+                $("#wrapper").toggleClass("toggled");
+
+            });
+        </script>
+</html>

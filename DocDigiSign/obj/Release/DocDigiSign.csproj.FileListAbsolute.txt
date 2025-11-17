@@ -1,0 +1,641 @@
+D:\DocDigiSign\DocDigiSign\obj\Release\DocDigiSign.csprojResolveAssemblyReference.cache
+D:\DocDigiSign\DocDigiSign\bin\ApplicationInsights.config
+D:\DocDigiSign\DocDigiSign\bin\roslyn\csc.exe
+D:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\DocDigiSign\DocDigiSign\bin\roslyn\System.Collections.Immutable.dll
+D:\DocDigiSign\DocDigiSign\bin\roslyn\System.Reflection.Metadata.dll
+D:\DocDigiSign\DocDigiSign\bin\roslyn\vbc.exe
+D:\DocDigiSign\DocDigiSign\bin\roslyn\VBCSCompiler.exe
+D:\DocDigiSign\DocDigiSign\bin\roslyn\VBCSCompiler.exe.config
+D:\DocDigiSign\DocDigiSign\bin\DocDigiSign.dll.config
+D:\DocDigiSign\DocDigiSign\bin\DocDigiSign.dll
+D:\DocDigiSign\DocDigiSign\bin\DocDigiSign.pdb
+D:\DocDigiSign\DocDigiSign\bin\Antlr3.Runtime.dll
+D:\DocDigiSign\DocDigiSign\bin\AspNet.ScriptManager.bootstrap.dll
+D:\DocDigiSign\DocDigiSign\bin\AspNet.ScriptManager.jQuery.dll
+D:\DocDigiSign\DocDigiSign\bin\BouncyCastle.Crypto.dll
+D:\DocDigiSign\DocDigiSign\bin\EntityFramework.dll
+D:\DocDigiSign\DocDigiSign\bin\EntityFramework.SqlServer.dll
+D:\DocDigiSign\DocDigiSign\bin\itextsharp.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.Agent.Intercept.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.DependencyCollector.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.Web.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.WindowsServer.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.ApplicationInsights.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Google.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.ScriptManager.MSAjax.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.ScriptManager.WebForms.dll
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Web.Infrastructure.dll
+D:\DocDigiSign\DocDigiSign\bin\Newtonsoft.Json.dll
+D:\DocDigiSign\DocDigiSign\bin\Owin.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Net.Http.Formatting.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Helpers.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Http.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Http.WebHost.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Mvc.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Optimization.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Providers.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Razor.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Deployment.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Razor.dll
+D:\DocDigiSign\DocDigiSign\bin\WebGrease.dll
+D:\DocDigiSign\DocDigiSign\bin\itextsharp.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.DependencyCollector.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.Web.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.WindowsServer.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.ApplicationInsights.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Optimization.xml
+D:\DocDigiSign\DocDigiSign\bin\Antlr3.Runtime.pdb
+D:\DocDigiSign\DocDigiSign\bin\Newtonsoft.Json.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Razor.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Deployment.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Razor.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Helpers.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Mvc.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Net.Http.Formatting.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Http.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Http.WebHost.xml
+D:\DocDigiSign\DocDigiSign\bin\EntityFramework.xml
+D:\DocDigiSign\DocDigiSign\bin\EntityFramework.SqlServer.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Providers.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Google.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+D:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.xml
+D:\DocDigiSign\DocDigiSign\obj\Release\DocDigiSign.dll
+D:\DocDigiSign\DocDigiSign\obj\Release\DocDigiSign.pdb
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Cors.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Http.Cors.dll
+D:\DocDigiSign\DocDigiSign\bin\System.Web.Http.Cors.xml
+E:\DocDigiSign\DocDigiSign\bin\ApplicationInsights.config
+E:\DocDigiSign\DocDigiSign\bin\roslyn\csc.exe
+E:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\DocDigiSign\DocDigiSign\bin\roslyn\System.Collections.Immutable.dll
+E:\DocDigiSign\DocDigiSign\bin\roslyn\System.Reflection.Metadata.dll
+E:\DocDigiSign\DocDigiSign\bin\roslyn\vbc.exe
+E:\DocDigiSign\DocDigiSign\bin\roslyn\VBCSCompiler.exe
+E:\DocDigiSign\DocDigiSign\bin\roslyn\VBCSCompiler.exe.config
+E:\DocDigiSign\DocDigiSign\bin\DocDigiSign.dll.config
+E:\DocDigiSign\DocDigiSign\bin\DocDigiSign.dll
+E:\DocDigiSign\DocDigiSign\bin\DocDigiSign.pdb
+E:\DocDigiSign\DocDigiSign\bin\Antlr3.Runtime.dll
+E:\DocDigiSign\DocDigiSign\bin\AspNet.ScriptManager.bootstrap.dll
+E:\DocDigiSign\DocDigiSign\bin\AspNet.ScriptManager.jQuery.dll
+E:\DocDigiSign\DocDigiSign\bin\BouncyCastle.Crypto.dll
+E:\DocDigiSign\DocDigiSign\bin\EntityFramework.dll
+E:\DocDigiSign\DocDigiSign\bin\EntityFramework.SqlServer.dll
+E:\DocDigiSign\DocDigiSign\bin\itextsharp.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.Agent.Intercept.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.DependencyCollector.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.PerfCounterCollector.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.Web.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.WindowsServer.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.ApplicationInsights.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Google.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.ScriptManager.MSAjax.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.ScriptManager.WebForms.dll
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Web.Infrastructure.dll
+E:\DocDigiSign\DocDigiSign\bin\Newtonsoft.Json.dll
+E:\DocDigiSign\DocDigiSign\bin\Owin.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Net.Http.Formatting.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Cors.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Helpers.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Http.Cors.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Http.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Http.WebHost.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Mvc.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Optimization.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Providers.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Razor.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Deployment.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.dll
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Razor.dll
+E:\DocDigiSign\DocDigiSign\bin\WebGrease.dll
+E:\DocDigiSign\DocDigiSign\bin\itextsharp.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.DependencyCollector.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.Web.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AI.WindowsServer.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.ApplicationInsights.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Net.Http.Formatting.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Http.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Http.Cors.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Optimization.xml
+E:\DocDigiSign\DocDigiSign\bin\Antlr3.Runtime.pdb
+E:\DocDigiSign\DocDigiSign\bin\Newtonsoft.Json.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Razor.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Deployment.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Razor.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Helpers.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Mvc.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Http.WebHost.xml
+E:\DocDigiSign\DocDigiSign\bin\EntityFramework.xml
+E:\DocDigiSign\DocDigiSign\bin\EntityFramework.SqlServer.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\DocDigiSign\DocDigiSign\bin\System.Web.Providers.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Google.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+E:\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.xml
+E:\DocDigiSign\DocDigiSign\obj\Release\DocDigiSign.csprojResolveAssemblyReference.cache
+E:\DocDigiSign\DocDigiSign\obj\Release\DocDigiSign.dll
+E:\DocDigiSign\DocDigiSign\obj\Release\DocDigiSign.pdb
+E:\Web Digital signature\DocDigiSign\DocDigiSign\obj\Release\DocDigiSign.csprojResolveAssemblyReference.cache
+E:\Web Digital signature\DocDigiSign\DocDigiSign\obj\Release\DocDigiSign.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\obj\Release\DocDigiSign.pdb
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\ApplicationInsights.config
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\csc.exe
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\System.Collections.Immutable.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\System.Reflection.Metadata.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\vbc.exe
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\VBCSCompiler.exe
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\roslyn\VBCSCompiler.exe.config
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\DocDigiSign.dll.config
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\DocDigiSign.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\DocDigiSign.pdb
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Antlr3.Runtime.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\AspNet.ScriptManager.bootstrap.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\AspNet.ScriptManager.jQuery.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\BouncyCastle.Crypto.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\EntityFramework.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\EntityFramework.SqlServer.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\itextsharp.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AI.Agent.Intercept.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AI.DependencyCollector.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AI.PerfCounterCollector.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AI.Web.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AI.WindowsServer.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.ApplicationInsights.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Google.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.ScriptManager.MSAjax.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.ScriptManager.WebForms.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Web.Infrastructure.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Newtonsoft.Json.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Owin.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Net.Http.Formatting.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Cors.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Helpers.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Http.Cors.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Http.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Http.WebHost.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Mvc.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Optimization.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Providers.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Razor.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Deployment.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Razor.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\WebGrease.dll
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\itextsharp.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AI.DependencyCollector.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AI.Web.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AI.WindowsServer.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.ApplicationInsights.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Newtonsoft.Json.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Net.Http.Formatting.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Http.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Http.Cors.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Optimization.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Antlr3.Runtime.pdb
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Razor.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Deployment.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Webpages.Razor.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Helpers.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Mvc.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Http.WebHost.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\EntityFramework.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\EntityFramework.SqlServer.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\System.Web.Providers.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Google.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+E:\Web Digital signature\DocDigiSign\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\ApplicationInsights.config
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\csc.exe
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\System.Collections.Immutable.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\System.Reflection.Metadata.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\vbc.exe
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\VBCSCompiler.exe
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\roslyn\VBCSCompiler.exe.config
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\DocDigiSign.dll.config
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\DocDigiSign.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\DocDigiSign.pdb
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Antlr3.Runtime.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\AspNet.ScriptManager.bootstrap.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\AspNet.ScriptManager.jQuery.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\BouncyCastle.Crypto.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\EntityFramework.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\EntityFramework.SqlServer.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\itextsharp.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AI.Agent.Intercept.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AI.DependencyCollector.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AI.PerfCounterCollector.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AI.Web.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AI.WindowsServer.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.ApplicationInsights.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.Google.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.ScriptManager.MSAjax.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.ScriptManager.WebForms.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Web.Infrastructure.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\MySql.Data.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Newtonsoft.Json.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Owin.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Net.Http.Formatting.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Cors.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Helpers.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Http.Cors.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Http.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Http.WebHost.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Mvc.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Optimization.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Providers.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Razor.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Webpages.Deployment.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Webpages.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Webpages.Razor.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\WebGrease.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Google.Protobuf.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Zstandard.Net.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\K4os.Compression.LZ4.Streams.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Ubiety.Dns.Core.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Buffers.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\K4os.Compression.LZ4.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\K4os.Hash.xxHash.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\itextsharp.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AI.DependencyCollector.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AI.Web.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AI.WindowsServer.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.ApplicationInsights.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\MySql.Data.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Newtonsoft.Json.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Net.Http.Formatting.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Http.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Http.Cors.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Optimization.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Antlr3.Runtime.pdb
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Razor.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Webpages.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Webpages.Deployment.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Webpages.Razor.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Helpers.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Mvc.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Http.WebHost.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\EntityFramework.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\EntityFramework.SqlServer.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\System.Web.Providers.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.Google.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.xml
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\obj\Release\DocDigiSign.csprojResolveAssemblyReference.cache
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\obj\Release\DocDigiSign.dll
+E:\Web Digital signature\DocDigiSign - MySQL\DocDigiSign\obj\Release\DocDigiSign.pdb
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\obj\Release\DocDigiSign.csprojResolveAssemblyReference.cache
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\obj\Release\DocDigiSign.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\obj\Release\DocDigiSign.pdb
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\ApplicationInsights.config
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\csc.exe
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\System.Collections.Immutable.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\System.Reflection.Metadata.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\vbc.exe
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\VBCSCompiler.exe
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\VBCSCompiler.exe.config
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\DocDigiSign.dll.config
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\DocDigiSign.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\DocDigiSign.pdb
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Antlr3.Runtime.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\AspNet.ScriptManager.bootstrap.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\AspNet.ScriptManager.jQuery.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\BouncyCastle.Crypto.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\EntityFramework.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\EntityFramework.SqlServer.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\itextsharp.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.Agent.Intercept.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.DependencyCollector.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.PerfCounterCollector.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.Web.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.WindowsServer.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.ApplicationInsights.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Google.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.ScriptManager.MSAjax.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.ScriptManager.WebForms.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Web.Infrastructure.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Newtonsoft.Json.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Owin.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Net.Http.Formatting.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Cors.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Helpers.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.Cors.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.WebHost.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Mvc.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Optimization.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Providers.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Razor.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.Deployment.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.Razor.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\WebGrease.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Google.Protobuf.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Zstandard.Net.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\K4os.Compression.LZ4.Streams.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Ubiety.Dns.Core.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Buffers.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\K4os.Compression.LZ4.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\K4os.Hash.xxHash.dll
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\itextsharp.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.DependencyCollector.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.Web.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.WindowsServer.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.ApplicationInsights.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\MySql.Data.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Newtonsoft.Json.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Net.Http.Formatting.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.Cors.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Optimization.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Antlr3.Runtime.pdb
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Razor.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.Deployment.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.Razor.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Helpers.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Mvc.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.WebHost.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\EntityFramework.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\EntityFramework.SqlServer.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Providers.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Google.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+E:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\ApplicationInsights.config
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\csc.exe
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\System.Collections.Immutable.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\System.Reflection.Metadata.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\vbc.exe
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\VBCSCompiler.exe
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\roslyn\VBCSCompiler.exe.config
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\DocDigiSign.dll.config
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\DocDigiSign.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\DocDigiSign.pdb
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Antlr3.Runtime.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\AspNet.ScriptManager.bootstrap.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\AspNet.ScriptManager.jQuery.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\BouncyCastle.Crypto.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\EntityFramework.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\EntityFramework.SqlServer.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\itextsharp.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.Agent.Intercept.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.DependencyCollector.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.PerfCounterCollector.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.Web.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.WindowsServer.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.ApplicationInsights.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Google.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.ScriptManager.MSAjax.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.ScriptManager.WebForms.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Web.Infrastructure.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Newtonsoft.Json.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Owin.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Net.Http.Formatting.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Cors.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Helpers.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.Cors.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.WebHost.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Mvc.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Optimization.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Providers.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Razor.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.Deployment.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.Razor.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\WebGrease.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Ubiety.Dns.Core.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\itextsharp.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.DependencyCollector.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.ServerTelemetryChannel.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.Web.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AI.WindowsServer.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.ApplicationInsights.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Newtonsoft.Json.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Net.Http.Formatting.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.Cors.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Optimization.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Antlr3.Runtime.pdb
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.FriendlyUrls.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Razor.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.Deployment.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Webpages.Razor.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Helpers.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Mvc.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Http.WebHost.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\EntityFramework.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\EntityFramework.SqlServer.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.Core.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.Owin.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Web.Providers.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Host.SystemWeb.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Facebook.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Cookies.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Google.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.Twitter.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\Microsoft.Owin.Security.OAuth.xml
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\obj\Release\DocDigiSign.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\obj\Release\DocDigiSign.pdb
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\bin\System.Runtime.InteropServices.RuntimeInformation.dll
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\obj\Release\DocDigiSign.csproj.CoreCompileInputs.cache
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\obj\Release\DocDigiSign.csproj.CopyComplete
+F:\Web Digital signature\DocDigiSign - MySQL - 2\DocDigiSign\obj\Release\DocDigiSign.csproj.AssemblyReference.cache

@@ -1,0 +1,180 @@
+*&---------------------------------------------------------------------*
+*& Report ZPDFFILEAPI
+*&---------------------------------------------------------------------*
+*&
+*&---------------------------------------------------------------------*
+REPORT ZPDFFILEAPI.
+
+
+DATA : phone_no TYPE string.
+  DATA : username TYPE string.
+  DATA : password TYPE string.
+DATA : lv_url type string.
+DATA : lv_message type string.
+DATA : errortext type string.
+DATA : subrc type SYSUBRC.
+DATA : lv_raw type xstring.
+* lv_tel_no_str =  ls_adr2-telnr_long.
+
+*      SELECT SINGLE
+*                    auth_id,
+*                    auth_token,
+*                    phone_no
+*                    FROM zsms_otp_twilio
+*                    INTO @DATA(wa_sms_otp_twilio).
+
+*      CONCATENATE  'https://api.twilio.com/2010-04-01/Accounts/' wa_sms_otp_twilio-auth_id '/Messages.json' INTO lv_url.
+
+
+
+      cl_http_client=>create_by_url(
+       EXPORTING
+       url = 'http://52.66.229.69/api/SignPdf?PREFIX=INV'
+       IMPORTING
+       client = DATA(lo_http_client1)
+       EXCEPTIONS
+       argument_not_found = 1
+       plugin_not_active = 2
+       internal_error = 3
+       OTHERS = 4 ).
+
+      DATA gv_auth_val TYPE string.
+      CHECK lo_http_client1 IS BOUND.
+
+      CALL METHOD lo_http_client1->request->set_header_field
+        EXPORTING
+          name  = 'TOKEN'
+          value = 'c892d185d04ddf98a8747474930fe9a1898a6782251312bd6813bd1a0ec0c053'.
+
+       CALL METHOD lo_http_client1->request->set_header_field
+        EXPORTING
+          name  = 'EMAIL'
+          value = 'amreshn2000@gmail.com'.
+
+
+
+      lo_http_client1->propertytype_logon_popup = if_http_client=>co_disabled.
+
+      lo_http_client1->request->set_content_type(
+         EXPORTING
+             content_type = if_rest_media_type=>GC_MULTIPART_FORM_DATA ).
+
+      lo_http_client1->request->set_header_field(            "
+      EXPORTING
+      name =  'Content-Type'
+      value = if_rest_media_type=>GC_MULTIPART_FORM_DATA ) .
+
+
+
+        data(part) = lo_http_client1->request->add_multipart( ).
+         part->set_content_type( content_type ='application/pdf' ).
+         part->set_header_field( name  = if_http_header_fields=>content_disposition
+                          value = 'form-data;name="test1";filename="D:\DELVALDMS\_ABAP102.pdf"' ).
+
+
+
+      data : lv_filename type string.
+
+        lv_filename = '/usr/sap/DEV/DVEBMGS00/work/sign.pdf'.
+
+      lo_http_client1->request->set_method(
+          EXPORTING
+          method = if_http_entity=>co_request_method_post ).    "POST Method
+
+      OPEN DATASET lv_filename FOR INPUT IN LEGACY BINARY MODE CODE PAGE '1100'.
+  IF sy-subrc = 0.
+    DO.
+      CLEAR lv_raw.
+      READ DATASET lv_filename INTO lv_raw.
+      IF sy-subrc EQ 0.
+*        DATA(lv_len) = strlen(lv_raw).
+        CALL METHOD part->set_data
+          EXPORTING
+            data   = lv_raw
+            offset = 0.
+*            length = lv_len.
+      ELSE.
+        EXIT.
+      ENDIF.
+   ENDDO.
+  ENDIF.
+
+  CLOSE DATASET lv_filename.
+
+
+      lo_http_client1->send(
+       EXCEPTIONS
+       http_communication_failure = 1
+       http_invalid_state = 2 ).
+
+
+      CHECK sy-subrc = 0.
+      lo_http_client1->receive(
+       EXCEPTIONS
+       http_communication_failure = 1
+       http_invalid_state = 2
+       http_processing_failed = 3 ).
+
+
+      IF sy-subrc <> 0.
+        subrc  = sy-subrc.
+        lo_http_client1->get_last_error(
+        IMPORTING
+          code = subrc
+          message = errortext
+          ).
+      ELSE.
+        DATA(lv_response1) = lo_http_client1->response->get_cdata( ).
+
+        lo_http_client1->RESPONSE->GET_STATUS(
+        importing
+          code = subrc
+          reason = errortext  ).
+
+
+      ENDIF.
+
+      DATA: ls_string             TYPE lvc_s_1022,
+      lt_string             TYPE lvc_t_1022.
+
+        DO .
+          data(lv_len) = STRLEN( lv_response1 ).
+          IF lv_len <> 1022.
+            ls_string-line = lv_response1+0(lv_len).
+          ELSE.
+            ls_string-line = lv_response1+0(1022).
+          ENDIF.
+          APPEND ls_string TO lt_string.
+          SHIFT lv_response1 BY 1022 PLACES.
+          IF lv_response1 IS INITIAL.
+            EXIT.
+          ENDIF.
+        ENDDO.
+
+    data lv_file(100) type c.
+
+*        CONCATENATE lv_file '\' lv_filename '.pdf' INTO lv_file.
+        CONCATENATE 'D:\' 'sign.pdf' INTO lv_file.
+
+      DATA: lv_responsex          TYPE xstring,
+      ls_string_sol             TYPE solix,
+      lt_string_sol             LIKE STANDARD TABLE OF ls_string_sol.
+
+        lv_responsex = lo_http_client1->response->get_data( ).
+
+        CALL FUNCTION 'SCMS_XSTRING_TO_BINARY'
+          EXPORTING
+            buffer     = lv_responsex
+          TABLES
+            binary_tab = lt_string_sol.
+
+        CALL FUNCTION 'SCMS_DOWNLOAD'
+          EXPORTING
+            filename = lv_file
+            binary   = 'X'
+            frontend = 'X'
+          TABLES
+            data     = lt_string_sol
+          EXCEPTIONS
+            error    = 1
+            OTHERS   = 2.
